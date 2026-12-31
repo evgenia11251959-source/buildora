@@ -50,6 +50,9 @@
     const requestedService=new URLSearchParams(location.search).get("service");
     const serviceOptions={web:0,automation:1,infrastructure:2,growth:3,support:4};
     if(requestedService in serviceOptions)serviceSelect.selectedIndex=serviceOptions[requestedService]+1;
+    const packageId=new URLSearchParams(location.search).get("package");
+    const packageNames={"business-card":"Сайт-візитка","landing":"Лендінг","corporate":"Корпоративний сайт","store":"Інтернет-магазин","faq-bot":"Бот техпідтримки та FAQ","order-bot":"Бот прийому замовлень","booking-bot":"Бот онлайн-запису","crm-bot":"Бот інтеграції з CRM","basic-plan":"Тариф «Базовий»","business-plan":"Тариф «Бізнес»","enterprise-plan":"Тариф «Підприємство»","cloud-start":"Початковий cloud-тариф","cloud-business":"Cloud-тариф для бізнесу","dedicated":"Виділений сервер","seo-audit":"SEO-аудит","seo-monthly":"SEO-підтримка","analytics":"Аналітика й звіти","content":"Контент-стратегія","support-start":"Support Start","maintenance":"Підтримка та оновлення","monitoring":"Моніторинг 24/7","urgent":"Термінова техпідтримка"};
+    if(packageId)document.getElementById("message").value=`Мене цікавить пакет: ${packageNames[packageId]||packageId}. Розкажіть, будь ласка, детальніше.`;
     document.getElementById("contact-form").addEventListener("submit",event=>{
       event.preventDefault();
       const form=new FormData(event.currentTarget);
