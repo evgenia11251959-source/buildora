@@ -19,8 +19,8 @@
 <body>
   <header class="header">
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
-    <nav class="nav" aria-label="Головна навігація"><a class="active" href="services.html">Послуги</a><a href="index.html">Головна</a></nav>
-    <div class="header-right"><a class="cta" href="mailto:hello@buildora.dev"><span>Зв'язатися</span><b>↗</b></a></div>
+    <nav class="nav" aria-label="Головна навігація"><a href="services.html">Послуги</a><a href="index.html">Головна</a><a href="contact.html">Контакти</a></nav>
+    <div class="header-right"><a class="cta" id="contact-service" href="contact.html"><span>Зв'язатися</span><b>↗</b></a></div>
   </header>
   <main>
     <div class="breadcrumb mono"><a href="services.html">Послуги</a> / <span id="crumb">Послуга</span></div>
@@ -36,7 +36,7 @@
   </main>
   <footer class="footer">
     <a class="footer-brand" href="index.html">BUILDORA</a>
-    <div class="footer-links"><a href="services.html">Послуги</a><a href="mailto:hello@buildora.dev">Контакти</a></div>
+    <div class="footer-links"><a href="services.html">Послуги</a><a href="contact.html">Контакти</a></div>
     <div class="footer-copy">© 2026 BUILDORA</div>
   </footer>
   <script>
@@ -49,6 +49,7 @@
     };
     const key=new URLSearchParams(location.search).get("service");
     const service=data[key]||data.web;
+    document.getElementById("contact-service").href=`contact.html?service=${encodeURIComponent(data[key]?key:"web")}`;
     document.getElementById("kicker").textContent=service.kicker;
     document.getElementById("crumb").textContent=service.crumb;
     document.getElementById("title").innerHTML=service.title;

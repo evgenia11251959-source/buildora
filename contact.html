@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buildora — Контакти</title>
+  <meta name="description" content="Розкажіть про ваш проєкт — команда Buildora зв'яжеться з вами.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root{--bg:#f6f6f4;--card:#efeee9;--ink:#1a1a18;--muted:#777b70;--line:#dcdcd6}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}.mono{font-family:"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.12em}
+    .header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line);background:rgba(246,246,244,.94)}.brand{display:inline-flex;align-items:center;gap:10px;width:max-content;text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}.nav{display:flex;gap:24px}.nav a{text-decoration:none;color:var(--muted);font-size:11px}.nav a.active,.nav a:hover{color:var(--ink)}.header-right{justify-self:end}.cta{height:44px;display:inline-flex;align-items:center;gap:24px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:0 14px;text-decoration:none;font-size:11px;font-weight:700}.cta b{font-size:18px;font-weight:400}
+    main{max-width:1180px;margin:auto;padding:74px 38px 90px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:9px}.eyebrow i{width:8px;height:8px;border-radius:50%;background:#96a17f}.layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;margin-top:24px}h1{max-width:500px;margin:0 0 22px;font-size:clamp(52px,7vw,88px);line-height:.92;letter-spacing:-.07em}.accent{color:var(--muted);font-weight:400}.intro{max-width:390px;color:#66695f;font-size:15px;line-height:1.7}.email{display:inline-block;margin-top:18px;font-size:13px;font-weight:700;text-decoration-thickness:1px;text-underline-offset:5px}
+    form{display:grid;gap:18px;border:1px solid var(--line);background:var(--card);padding:30px}.field{display:grid;gap:8px}.field label{font-size:10px;font-weight:700}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:0;background:#fbfbf9;color:var(--ink);padding:13px 12px;font:inherit;font-size:13px}.field textarea{min-height:140px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #6f7d5f;outline-offset:1px}.submit{height:48px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:0 15px;font-size:11px;font-weight:700}.submit:hover{background:transparent;color:var(--ink)}.note{margin:0;color:var(--muted);font-size:10px;line-height:1.5}
+    .footer{border-top:1px solid var(--line);padding:34px 38px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.footer-brand{text-decoration:none;font-size:12px;font-weight:800}.footer-links{display:flex;gap:22px}.footer-links a,.footer-copy{text-decoration:none;color:var(--muted);font-size:9px}.footer-copy{text-align:right}
+    @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}main{padding:48px 18px 60px}.layout{grid-template-columns:1fr;gap:30px}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
+    <nav class="nav" aria-label="Головна навігація"><a href="services.html">Послуги</a><a href="index.html">Головна</a><a class="active" href="contact.html">Контакти</a></nav>
+    <div class="header-right"><a class="cta" href="mailto:hello@buildora.dev"><span>Email</span><b>↗</b></a></div>
+  </header>
+  <main>
+    <div class="eyebrow mono"><i></i> Давайте обговоримо ваш проєкт</div>
+    <div class="layout">
+      <section>
+        <h1>Є ідея? <span class="accent">Почнімо.</span></h1>
+        <p class="intro">Розкажіть, що потрібно вашому бізнесу. Ми підготуємося до розмови й відповімо на вашу заявку електронною поштою.</p>
+        <a class="email" href="mailto:hello@buildora.dev">hello@buildora.dev ↗</a>
+      </section>
+      <form id="contact-form">
+        <div class="field"><label for="name">Ваше ім'я</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Робоча електронна пошта</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="service">Яка послуга вас цікавить?</label><select id="service" name="service" required><option value="">Оберіть послугу</option><option value="Вебсайт та інтернет-магазин">Сайти й інтернет-магазини</option><option value="Автоматизація">Автоматизація</option><option value="Інфраструктура">Інфраструктура</option><option value="SEO та цифровий розвиток">SEO та цифровий розвиток</option><option value="Технічна підтримка">Технічна підтримка</option><option value="Інше">Інше</option></select></div>
+        <div class="field"><label for="message">Коротко про проєкт</label><textarea id="message" name="message" required></textarea></div>
+        <button class="submit" type="submit"><span>Підготувати лист</span><span aria-hidden="true">↗</span></button>
+        <p class="note">Надсилання відкриє вашу поштову програму з підготовленим листом. Ваші дані не зберігаються на цьому сайті.</p>
+      </form>
+    </div>
+  </main>
+  <footer class="footer">
+    <a class="footer-brand" href="index.html">BUILDORA</a>
+    <div class="footer-links"><a href="services.html">Послуги</a><a href="contact.html">Контакти</a></div>
+    <div class="footer-copy">© 2026 BUILDORA</div>
+  </footer>
+  <script>
+    const serviceSelect=document.getElementById("service");
+    const requestedService=new URLSearchParams(location.search).get("service");
+    const serviceOptions={web:0,automation:1,infrastructure:2,growth:3,support:4};
+    if(requestedService in serviceOptions)serviceSelect.selectedIndex=serviceOptions[requestedService]+1;
+    document.getElementById("contact-form").addEventListener("submit",event=>{
+      event.preventDefault();
+      const form=new FormData(event.currentTarget);
+      const subject=encodeURIComponent(`Запит щодо послуги: ${form.get("service")}`);
+      const body=encodeURIComponent(`Ім'я: ${form.get("name")}\nEmail: ${form.get("email")}\nПослуга: ${form.get("service")}\n\nПроєкт:\n${form.get("message")}`);
+      window.location.href=`mailto:hello@buildora.dev?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
