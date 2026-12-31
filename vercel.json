@@ -1,4 +1,9 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/service", "destination": "/service.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
 }

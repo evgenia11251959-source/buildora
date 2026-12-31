@@ -49,7 +49,7 @@
     };
     const key=new URLSearchParams(location.search).get("service");
     const service=data[key]||data.web;
-    document.getElementById("contact-service").href=`contact.html?service=${encodeURIComponent(data[key]?key:"web")}`;
+    document.getElementById("contact-service").href=`/contact?service=${encodeURIComponent(data[key]?key:"web")}`;
     document.getElementById("kicker").textContent=service.kicker;
     document.getElementById("crumb").textContent=service.crumb;
     document.getElementById("title").innerHTML=service.title;
