@@ -3,47 +3,163 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buildora — Усі послуги</title>
-  <meta name="description" content="Web-сайти, автоматизація, хмарна інфраструктура, SEO та технічна підтримка від Buildora.">
+  <title>Buildora — Каталог послуг</title>
+  <meta name="description" content="Сайти, Telegram-боти, автоматизація та хмарні рішення Buildora. Прозорі ціни й готові рішення під ключ.">
   <link rel="icon" href="data:,">
   <style>
-    :root{--bg:#f6f6f4;--card:#efeee9;--ink:#1a1a18;--muted:#777b70;--line:#dcdcd6}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit}.mono{font-family:"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.12em}
-    .header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line);background:rgba(246,246,244,.94)}
-    .brand{display:inline-flex;align-items:center;gap:10px;width:max-content;color:var(--ink);text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}
-    .nav{display:flex;gap:24px}.nav a{text-decoration:none;color:var(--muted);font-size:11px}.nav a.active,.nav a:hover{color:var(--ink)}
-    .header-right{justify-self:end}.cta{height:44px;display:inline-flex;align-items:center;gap:24px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:0 14px;text-decoration:none;font-size:11px;font-weight:700}.cta b{font-size:18px;font-weight:400}
-    main{max-width:1364px;margin:auto;padding:70px 38px 80px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:9px}.eyebrow i{width:8px;height:8px;border-radius:50%;background:#96a17f}
-    h1{max-width:900px;margin:20px 0 46px;font-size:clamp(48px,7vw,96px);line-height:.92;letter-spacing:-.07em}.accent{color:var(--muted);font-weight:400}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{min-height:330px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:var(--card);padding:26px;text-decoration:none;transition:transform .25s,box-shadow .25s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,26,24,.08)}.card.featured{grid-column:span 2;min-height:280px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
-    .card-top{display:flex;justify-content:space-between;color:var(--muted);font-size:9px}.card h2{margin:60px 0 12px;font-size:clamp(32px,4vw,54px);line-height:1;letter-spacing:-.055em}.card.featured h2{margin-top:50px}.card p{max-width:480px;margin:0;color:#66695f;font-size:14px;line-height:1.6}.card-arrow{align-self:flex-end;width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:18px}.card-feature{align-self:center;height:190px;border:1px solid var(--line);background:#dce4d2;display:grid;place-items:center}.card-feature span{width:68%;height:60%;border:1px solid rgba(26,26,24,.12);background:#fbfbf9;box-shadow:0 16px 30px rgba(26,26,24,.07)}
-    .web{background:#dce4d2}.automation{background:#e5e5e3}.infrastructure{background:#e6e1d5}.growth{background:#dbe1e7}.support{background:#ded7c9}
-    .footer{border-top:1px solid var(--line);padding:34px 38px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.footer-brand{font-size:12px;font-weight:800}.footer-links{display:flex;gap:22px}.footer-links a,.footer-copy{text-decoration:none;color:var(--muted);font-size:9px}.footer-copy{text-align:right}
-    @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}main{padding:48px 18px 60px}.grid{grid-template-columns:1fr}.card.featured{grid-column:auto;grid-template-columns:1fr}.card-feature{display:none}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}.footer-copy{text-align:right}}
+    :root{--bg:#f6f6f4;--card:#efeee9;--ink:#1a1a18;--muted:#777b70;--line:#dcdcd6;--green:#dce4d2;--blue:#dbe1e7;--sand:#e6e1d5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}.mono{font-family:"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.12em}
+    .header{position:sticky;z-index:20;top:0;height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line);background:rgba(246,246,244,.95);backdrop-filter:blur(14px)}.brand{display:inline-flex;align-items:center;gap:10px;width:max-content;text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}.nav{display:flex;align-items:center;gap:22px}.nav a{text-decoration:none;color:var(--muted);font-size:10px}.nav a:hover{color:var(--ink)}.header-right{justify-self:end}.cta{height:42px;display:inline-flex;align-items:center;gap:20px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:0 13px;text-decoration:none;font-size:10px;font-weight:700}.cta b{font-size:17px;font-weight:400}
+    main{max-width:1364px;margin:auto;padding:62px 38px 80px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:9px}.eyebrow i{width:8px;height:8px;border-radius:50%;background:#96a17f}.hero{max-width:980px}.hero h1{margin:18px 0 18px;font-size:clamp(48px,7vw,92px);line-height:.92;letter-spacing:-.07em}.accent{color:var(--muted);font-weight:400}.hero p{max-width:700px;color:#66695f;font-size:15px;line-height:1.7}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:0 15px;border:1px solid var(--ink);background:var(--ink);color:white;text-decoration:none;font-size:10px;font-weight:700}.button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+    .section{margin-top:76px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.section-head h2{max-width:760px;margin:10px 0 0;font-size:clamp(30px,4.6vw,58px);line-height:1;letter-spacing:-.06em}.section-head p{max-width:500px;margin:8px 0 0;color:#66695f;font-size:13px;line-height:1.6}.section-label{color:var(--muted);font-size:9px}.usd-note{color:var(--muted);font-size:10px}
+    .web-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.web-card{min-height:250px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:#efeee9;padding:20px;text-decoration:none;transition:transform .2s,box-shadow .2s}.web-card:hover,.solution:hover,.case:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(26,26,24,.08)}.web-card .icon{font-size:24px}.web-card h3{margin:28px 0 9px;font-size:20px;letter-spacing:-.04em}.web-card p{margin:0;color:#66695f;font-size:12px;line-height:1.6}.web-card .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}.price{font-size:17px;font-weight:800}.text-link{color:var(--ink);font-size:10px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+    .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.plan{position:relative;border:1px solid var(--line);background:#efeee9;padding:24px}.plan.popular{border-color:var(--ink);box-shadow:inset 0 3px var(--ink)}.plan .flag{display:inline-block;margin-bottom:16px;color:var(--muted);font-size:9px}.plan h3{margin:0 0 10px;font-size:23px;letter-spacing:-.04em}.plan .plan-label{color:var(--muted);font-size:11px}.plan .plan-price{margin:16px 0;font-size:32px;font-weight:800;letter-spacing:-.05em}.plan .plan-price small{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0}.plan p{min-height:54px;color:#66695f;font-size:12px;line-height:1.6}.check-list{display:grid;gap:9px;margin:18px 0 22px;padding:0;list-style:none}.check-list li{position:relative;padding-left:22px;color:#44473f;font-size:11px;line-height:1.5}.check-list li::before{content:"✓";position:absolute;left:0;color:#748361;font-weight:800}.plan .button{width:100%}
+    .cloud-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cloud{border:1px solid var(--line);padding:22px;background:#e6e1d5}.cloud h3{margin:0;font-size:18px}.cloud .price{display:block;margin:16px 0 8px;font-size:28px}.cloud p{min-height:42px;color:#66695f;font-size:12px;line-height:1.6}
+    .solution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.solution{display:flex;flex-direction:column;border:1px solid var(--line);background:#efeee9;padding:22px;transition:transform .2s,box-shadow .2s}.solution-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:9px}.solution h3{margin:22px 0 8px;font-size:21px;letter-spacing:-.04em}.solution p{margin:0;color:#66695f;font-size:12px;line-height:1.6}.solution .check-list{flex:1}.solution-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-top:15px;border-top:1px solid var(--line)}.solution-bottom strong{font-size:17px}.solution-bottom small{display:block;margin-bottom:4px;color:var(--muted);font-size:9px}
+    .calculator{display:grid;grid-template-columns:.75fr 1.25fr;gap:24px;border:1px solid var(--line);background:#efeee9;padding:26px}.calc-intro h3{margin:0 0 12px;font-size:27px;letter-spacing:-.05em}.calc-intro p{color:#66695f;font-size:12px;line-height:1.7}.steps{display:flex;gap:7px;margin:22px 0}.step-dot{width:27px;height:27px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--muted);font-size:10px}.step-dot.active{background:var(--ink);border-color:var(--ink);color:white}.calc-work h3{margin:0 0 14px;font-size:17px}.option-list{display:grid;gap:8px}.option{display:grid;grid-template-columns:22px 1fr auto;align-items:start;gap:10px;border:1px solid var(--line);background:#fbfbf9;padding:13px;cursor:pointer}.option.selected{border-color:#79856b;box-shadow:inset 0 0 0 1px #79856b}.option input{margin:3px 0 0;accent-color:#667454}.option strong{display:block;font-size:12px}.option small{display:block;margin-top:4px;color:var(--muted);font-size:10px;line-height:1.5}.option em{font-size:10px;font-style:normal;color:var(--muted);white-space:nowrap}.calc-controls{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:18px}.calc-total{font-size:11px;color:var(--muted)}.calc-total strong{display:block;margin-top:4px;color:var(--ink);font-size:23px}.calc-controls button{min-height:40px;padding:0 13px;border:1px solid var(--ink);background:var(--ink);color:white;font-size:10px;font-weight:700}.calc-controls button:disabled{opacity:.4;cursor:not-allowed}.calc-controls .back{background:transparent;color:var(--ink)}
+    .timeline{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.timeline-item{padding:21px 18px;border-right:1px solid var(--line)}.timeline-item:last-child{border:0}.timeline-item span{color:var(--muted);font-size:9px}.timeline-item h3{margin:14px 0 7px;font-size:16px}.timeline-item p{margin:0;color:#66695f;font-size:11px;line-height:1.6}
+    .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.case{border:1px solid var(--line);background:#efeee9;padding:20px;transition:transform .2s,box-shadow .2s}.case-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:9px}.case h3{margin:24px 0 8px;font-size:20px}.case .tags{color:var(--muted);font-size:9px;line-height:1.7}.case p{min-height:70px;color:#66695f;font-size:12px;line-height:1.6}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:14px;border-top:1px solid var(--line)}.metric strong{display:block;font-size:21px}.metric span{color:var(--muted);font-size:9px}
+    .reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.review{border:1px solid var(--line);background:#efeee9;padding:22px}.stars{color:#758263;letter-spacing:.14em}.review blockquote{margin:18px 0 24px;font-size:13px;line-height:1.7}.review strong{display:block;font-size:12px}.review span{display:block;margin-top:5px;color:var(--muted);font-size:10px}
+    .faq{border-top:1px solid var(--line)}.faq details{border-bottom:1px solid var(--line)}.faq summary{position:relative;padding:19px 42px 19px 0;cursor:pointer;list-style:none;font-size:14px;font-weight:700}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:5px;top:14px;font-size:23px;font-weight:400}.faq details[open] summary::after{content:"−"}.faq details p{max-width:850px;margin:0;padding:0 30px 20px 0;color:#66695f;font-size:12px;line-height:1.7}
+    .bottom-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:76px;padding:30px;background:var(--green)}.bottom-cta h2{margin:0;font-size:clamp(26px,4vw,42px);letter-spacing:-.05em}.bottom-cta p{margin:9px 0 0;color:#66695f;font-size:12px}
+    .footer{border-top:1px solid var(--line);padding:32px 38px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.footer-brand{font-size:12px;font-weight:800;text-decoration:none}.footer-links{display:flex;gap:22px}.footer-links a,.footer-copy{color:var(--muted);font-size:9px;text-decoration:none}.footer-copy{text-align:right}
+    @media(max-width:900px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}main{padding:46px 18px 60px}.web-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-grid,.reviews{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,1fr)}.timeline-item:nth-child(2){border-right:0}.timeline-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.footer{padding:28px 18px}}
+    @media(max-width:640px){.section{margin-top:56px}.section-head{display:block}.web-grid,.plans,.cloud-grid,.solution-grid,.calculator{grid-template-columns:1fr}.web-card{min-height:210px}.plan p,.cloud p,.case p{min-height:0}.calc-controls{align-items:flex-end}.calc-controls button{max-width:170px}.timeline{grid-template-columns:1fr}.timeline-item{border-right:0;border-bottom:1px solid var(--line)}.timeline-item:last-child{border-bottom:0}.bottom-cta{align-items:flex-start;flex-direction:column}.footer{grid-template-columns:1fr auto}.footer-links{display:none}}
   </style>
 </head>
 <body>
   <header class="header">
-    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
-    <nav class="nav" aria-label="Головна навігація"><a class="active" href="services.html">Послуги</a><a href="index.html">Головна</a><a href="contact.html">Контакти</a></nav>
-    <div class="header-right"><a class="cta" href="contact.html"><span>Зв'язатися</span><b>↗</b></a></div>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
+    <nav class="nav" aria-label="Навігація"><a href="#catalog">Каталог</a><a href="#automation">Автоматизація</a><a href="#calculator">Калькулятор</a><a href="#cases">Кейси</a></nav>
+    <div class="header-right"><a class="cta" href="/contact"><span>Зв'язатися</span><b>↗</b></a></div>
   </header>
   <main>
-    <div class="eyebrow mono"><i></i> 05 послуг для цифрового росту</div>
-    <h1>Від ідеї до <span class="accent">діючого продукту.</span></h1>
-    <section class="grid" aria-label="Усі послуги">
-      <a class="card featured web" href="service.html?service=web"><div><div class="card-top mono"><span>01 / WEB</span><span>Від $250</span></div><h2>Сайти й інтернет-магазини</h2><p>Лендінги, корпоративні сайти та повноцінні магазини з оплатою й доставкою.</p></div><div class="card-feature"><span></span></div></a>
-      <a class="card automation" href="service.html?service=automation"><div><div class="card-top mono"><span>02 / AUTOMATION</span><span>Від $200</span></div><h2>Автоматизація</h2><p>Telegram-боти, CRM-зв'язки, бронювання та AI-підтримка.</p></div><span class="card-arrow">↗</span></a>
-      <a class="card infrastructure" href="service.html?service=infrastructure"><div><div class="card-top mono"><span>03 / INFRASTRUCTURE</span><span>Від $12/міс.</span></div><h2>Інфраструктура</h2><p>Хмарні сервери, VPS і виділені ресурси для безперебійної роботи.</p></div><span class="card-arrow">↗</span></a>
-      <a class="card growth" href="service.html?service=growth"><div><div class="card-top mono"><span>04 / GROWTH</span><span>Від $180/міс.</span></div><h2>SEO й розвиток</h2><p>Аналітика, пошукова оптимізація та контент для стабільного росту.</p></div><span class="card-arrow">↗</span></a>
-      <a class="card support" href="service.html?service=support"><div><div class="card-top mono"><span>05 / SUPPORT</span><span>Від $90/міс.</span></div><h2>Підтримка</h2><p>Оновлення, моніторинг, резервні копії та швидке технічне реагування.</p></div><span class="card-arrow">↗</span></a>
+    <section class="hero">
+      <div class="eyebrow mono"><i></i> Каталог послуг</div>
+      <h1>Готові рішення та <span class="accent">послуги під ключ.</span></h1>
+      <p>Перегляньте наші сайти, Telegram-боти та хмарні рішення. Оберіть послугу, щоб дізнатися деталі.</p>
+      <div class="hero-actions"><a class="button" href="#catalog">Переглянути послуги <span>↓</span></a><a class="button secondary" href="#automation">CRM та інтеграції ↗</a></div>
+      <p class="usd-note">Усі ціни вказані в доларах США (USD).</p>
     </section>
+
+    <section class="section" id="catalog">
+      <div class="section-head"><div><div class="section-label mono">01 / DIGITAL PRODUCTS</div><h2>Сайти та інтернет-магазини</h2></div><div class="usd-note">Готові рішення для вашої присутності в інтернеті.</div></div>
+      <div class="web-grid">
+        <a class="web-card" href="/service?service=web"><span class="icon">🌐</span><div><h3>Сайт-візитка</h3><p>До 5 блоків, форма зв’язку та адаптивний дизайн.</p></div><div class="price-row"><span class="price">$95</span><span class="text-link">Детальніше →</span></div></a>
+        <a class="web-card" href="/service?service=web"><span class="icon">↗</span><div><h3>Лендінг із високою конверсією</h3><p>До 10 блоків, аналітика, піксель і структура для конверсії.</p></div><div class="price-row"><span class="price">$195</span><span class="text-link">Детальніше →</span></div></a>
+        <a class="web-card" href="/service?service=web"><span class="icon">▦</span><div><h3>Корпоративний сайт</h3><p>До 8 сторінок, новини або блог, команда та базове SEO.</p></div><div class="price-row"><span class="price">$365</span><span class="text-link">Детальніше →</span></div></a>
+        <a class="web-card" href="/service?service=web"><span class="icon">🛍️</span><div><h3>Інтернет-магазин</h3><p>До 100 товарів, кошик, онлайн-оплата та панель керування.</p></div><div class="price-row"><span class="price">$490</span><span class="text-link">Детальніше →</span></div></a>
+      </div>
+    </section>
+
+    <section class="section" id="telegram">
+      <div class="section-head"><div><div class="section-label mono">02 / TELEGRAM PRODUCTS</div><h2>Telegram-боти: пакети та індивідуальні рішення</h2></div><div class="usd-note">Від швидкого старту до власної цифрової екосистеми.</div></div>
+      <div class="plans">
+        <article class="plan"><span class="flag mono">⚡ Старт / швидкий запуск</span><h3>Базовий</h3><div class="plan-label">Тариф 1</div><div class="plan-price">За запитом</div><p>Первинна комунікація та кваліфікація лідів без складного бекенду. Запуск за 2–3 дні.</p><div class="section-label mono">Що входить</div><ul class="check-list"><li>Автовідповідач 24/7: FAQ, контакти, графік</li><li>Лід-квіз або опитування</li><li>Ручні розсилки по базі користувачів</li><li>Пересилання заявок менеджеру в окремий чат</li></ul><a class="button" href="/contact?service=automation">Обрати базовий →</a></article>
+        <article class="plan popular"><span class="flag mono">Популярний вибір · Pro / CRM</span><h3>Бізнес</h3><div class="plan-label">Тариф 2</div><div class="plan-price">За запитом</div><p>Інструмент лідогенерації, регулярного продажу та автоматизації операцій.</p><div class="section-label mono">Що входить</div><ul class="check-list"><li>Каталог товарів/послуг або меню з кошиком</li><li>Онлайн-оплата й рекурентні підписки</li><li>Календар бронювань і часові слоти</li><li>Інтеграція з Google Таблицями, KeyCRM, Notion</li><li>Сегментація й тригерні ланцюжки</li></ul><a class="button" href="/contact?service=automation">Обрати бізнес →</a></article>
+        <article class="plan"><span class="flag mono">👑 Індивідуально / екосистема</span><h3>Підприємство</h3><div class="plan-label">Тариф 3</div><div class="plan-price">від $200<small>+</small></div><p>Кастомне технологічне рішення під ключ, що доповнить або замінить окремий застосунок.</p><div class="section-label mono">Що входить</div><ul class="check-list"><li>Telegram Mini App: магазин або сервіс</li><li>AI-асистент із базою знань компанії</li><li>Криптоплатежі та фінтех-інтеграції</li><li>Кабінети, курси, LMS або тікет-системи</li><li>API-синхронізація з базами й складським обліком</li></ul><a class="button" href="/contact?service=automation">Замовити тариф →</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="hosting">
+      <div class="section-head"><div><div class="section-label mono">03 / CLOUD</div><h2>Хмарний хостинг та доменна інфраструктура</h2></div><div class="usd-note">Надійне розміщення з масштабуванням під ваші задачі.</div></div>
+      <div class="cloud-grid">
+        <article class="cloud"><h3>Початковий хмарний тариф</h3><span class="price">$4 <small>/ mo</small></span><p>10 ГБ NVMe, 1 сайт, безкоштовний SSL та щоденні бекапи.</p><a class="text-link" href="/contact?service=infrastructure">Обрати тариф →</a></article>
+        <article class="cloud"><h3>Хмарний тариф для бізнесу</h3><span class="price">$8 <small>/ mo</small></span><p>30 ГБ NVMe, 5 сайтів, пріоритетна підтримка, DDoS-захист.</p><a class="text-link" href="/contact?service=infrastructure">Обрати тариф →</a></article>
+        <article class="cloud"><h3>Виділений сервер</h3><span class="price">$18 <small>/ mo</small></span><p>100 ГБ NVMe, безліміт сайтів, виділені ресурси сервера.</p><a class="text-link" href="/contact?service=infrastructure">Обрати тариф →</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="automation">
+      <div class="section-head"><div><div class="section-label mono">04 / BUSINESS AUTOMATION</div><h2>Автоматизація бізнес-процесів</h2><p>Рішення чат-ботів для будь-яких процесів. Автоматизуйте рутину за допомогою Telegram- і вебботів, що обслуговують клієнтів 24/7.</p></div><div class="usd-note">Усі ціни вказані в доларах США (USD).</div></div>
+      <div class="solution-grid">
+        <article class="solution"><div class="solution-top"><span>🛍️ ЕЛЕКТРОННА КОМЕРЦІЯ</span><span>01</span></div><h3>Бот прийому та оплати замовлень</h3><p>Каталог товарів, інтерактивний кошик, оплата картками та сповіщення кур’єрам.</p><ul class="check-list"><li>Каталог товарів у Telegram Mini App</li><li>Apple Pay, Google Pay, Stripe</li><li>Автоматичне формування фіскальних чеків</li></ul><div class="solution-bottom"><div><small>ВІД · 5 ДНІВ</small><strong>$180</strong></div><a class="text-link" href="/contact?service=automation">Детальніше →</a></div></article>
+        <article class="solution"><div class="solution-top"><span>💬 ПІДТРИМКА З ШІ</span><span>02</span></div><h3>Бот техпідтримки та FAQ 24/7</h3><p>Розумні відповіді на основі бази знань із передачею складних питань оператору.</p><ul class="check-list"><li>База знань на базі ChatGPT / LLM</li><li>Передача складних запитів оператору</li><li>Автоматичний переклад на 50+ мов</li></ul><div class="solution-bottom"><div><small>ВІД · 3 ДНІ</small><strong>$140</strong></div><a class="text-link" href="/contact?service=automation">Детальніше →</a></div></article>
+        <article class="solution"><div class="solution-top"><span>📅 ПОСЛУГИ ТА САЛОНИ</span><span>03</span></div><h3>Бот онлайн-запису та бронювання</h3><p>Вибір спеціаліста й часу, Google Calendar, нагадування та передоплата.</p><ul class="check-list"><li>Двостороння синхронізація з Google Calendar</li><li>SMS та Telegram-нагадування за 2 години</li><li>Збір передоплати для зменшення неявок</li></ul><div class="solution-bottom"><div><small>ВІД · 5 ДНІВ</small><strong>$230</strong></div><a class="text-link" href="/contact?service=automation">Детальніше →</a></div></article>
+        <article class="solution"><div class="solution-top"><span>⚡ ДЛЯ БІЗНЕСУ</span><span>04</span></div><h3>Бот сповіщень та інтеграції з CRM</h3><p>Передача лідів із сайтів та реклами у Telegram-чати, CRM, HubSpot або Notion.</p><ul class="check-list"><li>Сповіщення про нову заявку за 2 секунди</li><li>Webhooks, Zapier, n8n</li><li>Розподіл лідів за менеджерами та ролями</li></ul><div class="solution-bottom"><div><small>ВІД · 7 ДНІВ</small><strong>$310</strong></div><a class="text-link" href="/contact?service=automation">Детальніше →</a></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="section-head"><div><div class="section-label mono">05 / ESTIMATE BUILDER</div><h2>Інтерактивний калькулятор вартості</h2><p>Оберіть рішення за 4 кроки й отримайте попередню оцінку. Остаточна вартість підтверджується після обговорення обсягу робіт.</p></div><div class="usd-note">Прозоре ціноутворення · без прихованих платежів</div></div>
+      <div class="calculator">
+        <aside class="calc-intro"><h3>Оцініть свій проєкт</h3><p>Це попередня оцінка на основі вибраних функцій, а не остаточна комерційна пропозиція.</p><div class="steps" aria-label="Кроки калькулятора"><span class="step-dot active">1</span><span class="step-dot">2</span><span class="step-dot">3</span><span class="step-dot">4</span></div><div class="section-label mono" id="step-label">КРОК 1 З 4</div></aside>
+        <div class="calc-work" id="calc-work" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="section-head"><div><div class="section-label mono">06 / НАШ ПІДХІД</div><h2>Від першої розмови до розвитку</h2></div><p>Працюємо прозоро: допомагаємо визначити задачу, запускаємо потрібне рішення й залишаємося поруч після релізу.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="mono">01 / ЗНАЙОМСТВО</span><h3>Розуміємо контекст</h3><p>Уточнюємо цілі, аудиторію, наявні процеси й обмеження.</p></article>
+        <article class="timeline-item"><span class="mono">02 / ПЛАН</span><h3>Фіксуємо обсяг і ціну</h3><p>Узгоджуємо функції, етапи, строки та очікування до початку робіт.</p></article>
+        <article class="timeline-item"><span class="mono">03 / ЗАПУСК</span><h3>Створюємо й перевіряємо</h3><p>Розробляємо, тестуємо сценарії та готуємо запуск продукту.</p></article>
+        <article class="timeline-item"><span class="mono">04 / РОЗВИТОК</span><h3>Підтримуємо зростання</h3><p>Допомагаємо з підтримкою, аналітикою та наступними ітераціями.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-head"><div><div class="section-label mono">07 / CASE HISTORY</div><h2>Наші кейси та досягнення</h2><p>Приклади реалізованих рішень і показників із наданого портфоліо.</p></div><a class="text-link" href="/contact">Обговорити ваш проєкт →</a></div>
+      <div class="case-grid">
+        <article class="case"><div class="case-top"><span>☕ E-COMMERCE</span><span>01</span></div><h3>Zerno Coffee Supply</h3><div class="tags">Next.js · Stripe · Telegram Bot</div><p>Онлайн-магазин із регулярними підписками й автоматичним надсиланням замовлень у Telegram.</p><div class="metrics"><div class="metric"><strong>+140%</strong><span>Ріст замовлень у перший місяць</span></div><div class="metric"><strong>6 днів</strong><span>Від ідеї до першої оплати</span></div></div></article>
+        <article class="case"><div class="case-top"><span>✂️ BOOKING AUTOMATION</span><span>02</span></div><h3>Boroda Barbershop Chain</h3><div class="tags">Telegram WebApp · Google Calendar · CRM API</div><p>Самостійний запис клієнтів із вибором спеціаліста, часу та внесенням передоплати в Telegram.</p><div class="metrics"><div class="metric"><strong>−85%</strong><span>Дзвінків на рецепцію</span></div><div class="metric"><strong>0</strong><span>Неявок завдяки депозиту</span></div></div></article>
+        <article class="case"><div class="case-top"><span>🚛 BUSINESS PORTAL</span><span>03</span></div><h3>Omni Trans Logistics</h3><div class="tags">React · Tailwind · Webhooks / n8n</div><p>Портал із калькулятором фрахту та передачею заявок у закритий диспетчерський Telegram-канал.</p><div class="metrics"><div class="metric"><strong>12 сек.</strong><span>До передачі ліда диспетчеру</span></div><div class="metric"><strong>4×</strong><span>Пропускна здатність заявок</span></div></div></article>
+      </div>
+      <div class="hero-actions"><a class="button secondary" href="#cases">Переглянути всі кейси ↗</a><span class="usd-note">Деталі архітектури та стеку — за запитом.</span></div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="section-head"><div><div class="section-label mono">08 / ВІДГУКИ</div><h2>Нам довіряють підприємці та бізнеси</h2></div></div>
+      <div class="reviews">
+        <article class="review"><div class="stars" aria-label="5 зірок">★★★★★</div><blockquote>«Сайт та бот запустили рівно за 4 дні. Вартість була прозорою з першої консультації — жодних прихованих доплат чи сюрпризів.»</blockquote><strong>Олена Ростова</strong><span>Співвласниця обсмажувального виробництва та кав’ярень</span></article>
+        <article class="review"><div class="stars" aria-label="5 зірок">★★★★★</div><blockquote>«Telegram-бот від Buildora автоматизував понад 70% рутинних запитань та записів. Наші адміністратори можуть займатися клієнтами в залі.»</blockquote><strong>Андрій Бойко</strong><span>Керівник операцій мережі Boroda Barbershop</span></article>
+        <article class="review"><div class="stars" aria-label="5 зірок">★★★★★</div><blockquote>«Швидкий CDN-хостинг, мобільна версія та стабільна робота під час активних рекламних кампаній.»</blockquote><strong>Марина Шевченко</strong><span>Керівниця з маркетингу зростання, Omni Logistics</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head"><div><div class="section-label mono">09 / FAQ</div><h2>Поширені запитання</h2></div></div>
+      <div class="faq">
+        <details><summary>Як формується остаточна вартість?</summary><p>Вартість залежить від узгодженого обсягу робіт, інтеграцій і строків. Ціни на сторінці — орієнтири; остаточну оцінку погоджуємо до старту.</p></details>
+        <details><summary>Що потрібно, щоб почати роботу?</summary><p>Коротко опишіть задачу, цільову аудиторію та бажаний результат. Якщо вже є сайт, контент або технічні вимоги — додайте їх до заявки.</p></details>
+        <details><summary>Чи можна замовити індивідуальну інтеграцію з CRM?</summary><p>Так. Опишіть вашу CRM і потрібний потік даних у формі контакту — перевіримо доступні API та підготуємо оцінку.</p></details>
+        <details><summary>Чи доступна підтримка після запуску?</summary><p>Так, можна замовити технічну підтримку, оновлення, моніторинг і подальший розвиток окремо або в межах погодженого пакета.</p></details>
+        <details><summary>Як працює калькулятор?</summary><p>Калькулятор показує орієнтовну суму за вибраними опціями. Це не є офертою; обсяг робіт і підсумкову вартість підтверджуємо окремо.</p></details>
+      </div>
+    </section>
+    <section class="bottom-cta"><div><h2>Є задача для Buildora?</h2><p>Розкажіть про неї — підкажемо наступний крок.</p></div><a class="button" href="/contact">Надіслати запит ↗</a></section>
   </main>
-  <footer class="footer">
-    <a class="footer-brand" href="index.html" style="text-decoration:none">BUILDORA</a>
-    <div class="footer-links"><a href="services.html">Послуги</a><a href="contact.html">Контакти</a></div>
-    <div class="footer-copy">© 2026 BUILDORA</div>
-  </footer>
+  <footer class="footer"><a class="footer-brand" href="/">BUILDORA</a><div class="footer-links"><a href="/services">Каталог послуг</a><a href="/">Головна</a><a href="/contact">Контакти</a></div><div class="footer-copy">© 2026 BUILDORA</div></footer>
+  <script>
+    const basePrices={bot:140,landing:195,bundle:420};
+    const featurePrices={payments:70,crm:60,ai:90,booking:55};
+    const extraPrices={analytics:25,hosting:18,maintenance:45};
+    const calcState={step:1,base:"bot",features:new Set(),extras:new Set()};
+    const stepOptions=[
+      {title:"Оберіть базове рішення:",type:"radio",items:[["bot","🤖 Telegram-бот","Автоматизація процесів і спілкування з клієнтами",140],["landing","🚀 Лендінг","Сучасний односторінковий сайт для залучення клієнтів",195],["bundle","⚡ Сайт + Telegram-бот","Повне рішення для вашого бізнесу",420]]},
+      {title:"Оберіть основні функції:",type:"checkbox",items:[["payments","Онлайн-оплата","Платіжний сценарій і підтвердження замовлення",70],["crm","Синхронізація з CRM","Передача лідів через доступний API або webhook",60],["ai","AI-помічник","Відповіді на основі узгоджених матеріалів",90],["booking","Запис і бронювання","Слоти, заявки та нагадування",55]]},
+      {title:"Оберіть додаткові опції:",type:"checkbox",items:[["analytics","Аналітика","Налаштування базових подій і звітності",25],["hosting","Хостинг на старті","Допомога з налаштуванням інфраструктури",18],["maintenance","Місяць підтримки","Оновлення та технічні консультації після запуску",45]]}
+    ];
+    const currency=new Intl.NumberFormat("uk-UA",{style:"currency",currency:"USD",maximumFractionDigits:0});
+    const total=()=>basePrices[calcState.base]+[...calcState.features].reduce((sum,key)=>sum+featurePrices[key],0)+[...calcState.extras].reduce((sum,key)=>sum+extraPrices[key],0);
+    function renderCalculator(){
+      document.querySelectorAll(".step-dot").forEach((el,index)=>el.classList.toggle("active",index+1===calcState.step));
+      document.getElementById("step-label").textContent=`КРОК ${calcState.step} З 4`;
+      const root=document.getElementById("calc-work");
+      if(calcState.step<=3){
+        const step=stepOptions[calcState.step-1];
+        const selected=calcState.step===1?calcState.base:calcState.step===2?calcState.features:calcState.extras;
+        root.innerHTML=`<h3>${step.title}</h3><div class="option-list">${step.items.map(([key,title,description,price])=>{const checked=step.type==="radio"?selected===key:selected.has(key);return `<label class="option${checked?" selected":""}"><input type="${step.type}" name="step-${calcState.step}" value="${key}" ${checked?"checked":""}><span><strong>${title}</strong><small>${description}</small></span><em>${step.type==="radio"?`Від ${currency.format(price)}`:`+${currency.format(price)}`}</em></label>`}).join("")}</div><div class="calc-controls"><div class="calc-total">Базова оцінка<strong>${currency.format(total())}</strong></div><div>${calcState.step>1?'<button class="back" type="button" data-action="back">Назад</button>':""} <button type="button" data-action="next">Далі: ${calcState.step===1?"Обрати функції":calcState.step===2?"Додаткові опції":"Підсумок" } →</button></div></div>`;
+        root.querySelectorAll("input").forEach(input=>input.addEventListener("change",()=>{const set=calcState.step===2?calcState.features:calcState.extras;if(calcState.step===1)calcState.base=input.value;else if(input.checked)set.add(input.value);else set.delete(input.value);renderCalculator()}));
+      }else{
+        const selectedBase=stepOptions[0].items.find(item=>item[0]===calcState.base);
+        const selectedItems=[...calcState.features].map(key=>stepOptions[1].items.find(item=>item[0]===key)?.[1]).concat([...calcState.extras].map(key=>stepOptions[2].items.find(item=>item[0]===key)?.[1])).filter(Boolean);
+        root.innerHTML=`<h3>Попередній підсумок</h3><div class="option-list"><div class="option selected"><span><strong>${selectedBase[1]}</strong><small>Базове рішення</small></span><em>${currency.format(basePrices[calcState.base])}</em></div>${selectedItems.length?selectedItems.map(title=>`<div class="option"><span><strong>${title}</strong></span></div>`).join(""):"<div class='option'><span><strong>Додаткові опції не вибрані</strong></span></div>"}</div><div class="calc-controls"><div class="calc-total">Попередня оцінка<strong>${currency.format(total())}</strong></div><div><button class="back" type="button" data-action="back">Змінити</button> <a class="button" href="/contact?service=${calcState.base==="landing"?"web":"automation"}">Залишити заявку ↗</a></div></div><p class="usd-note">Фінальна сума залежить від технічних вимог і погоджується до початку робіт.</p>`;
+      }
+      root.querySelector('[data-action="next"]')?.addEventListener("click",()=>{calcState.step=Math.min(4,calcState.step+1);renderCalculator()});
+      root.querySelector('[data-action="back"]')?.addEventListener("click",()=>{calcState.step=Math.max(1,calcState.step-1);renderCalculator()});
+    }
+    renderCalculator();
+  </script>
 </body>
 </html>

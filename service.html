@@ -18,12 +18,12 @@
 </head>
 <body>
   <header class="header">
-    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
-    <nav class="nav" aria-label="Головна навігація"><a href="services.html">Послуги</a><a href="index.html">Головна</a><a href="contact.html">Контакти</a></nav>
-    <div class="header-right"><a class="cta" id="contact-service" href="contact.html"><span>Зв'язатися</span><b>↗</b></a></div>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
+    <nav class="nav" aria-label="Головна навігація"><a href="/services">Послуги</a><a href="/">Головна</a><a href="/contact">Контакти</a></nav>
+    <div class="header-right"><a class="cta" id="contact-service" href="/contact"><span>Зв'язатися</span><b>↗</b></a></div>
   </header>
   <main>
-    <div class="breadcrumb mono"><a href="services.html">Послуги</a> / <span id="crumb">Послуга</span></div>
+    <div class="breadcrumb mono"><a href="/services">Послуги</a> / <span id="crumb">Послуга</span></div>
     <section class="hero">
       <div><div class="kicker mono" id="kicker">01 / WEB</div><h1 id="title">Сайти та <span class="accent">інтернет-магазини.</span></h1></div>
       <div class="hero-copy"><p id="intro"></p><span class="price mono" id="price"></span></div>
@@ -35,15 +35,15 @@
     <section class="process"><h2>Як ми працюємо</h2><div id="process"></div></section>
   </main>
   <footer class="footer">
-    <a class="footer-brand" href="index.html">BUILDORA</a>
-    <div class="footer-links"><a href="services.html">Послуги</a><a href="contact.html">Контакти</a></div>
+    <a class="footer-brand" href="/">BUILDORA</a>
+    <div class="footer-links"><a href="/services">Послуги</a><a href="/contact">Контакти</a></div>
     <div class="footer-copy">© 2026 BUILDORA</div>
   </footer>
   <script>
     const data={
-      web:{kicker:"01 / WEB",crumb:"WEB",title:"Сайти та <span class='accent'>інтернет-магазини.</span>",intro:"Створюємо швидкі й зрозумілі цифрові продукти, які продають.",price:"Від $250",summaryTitle:"Що ми створюємо",summary:"Лендінги, корпоративні сайти, магазини та складні web-портали з адаптивним дизайном.",items:[["01","Лендінг під ключ"],["02","Корпоративний сайт"],["03","Інтернет-магазин"],["04","Кастомний web-портал"]]},
-      automation:{kicker:"02 / AUTOMATION",crumb:"AUTOMATION",title:"Автоматизація <span class='accent'>щоденної роботи.</span>",intro:"Підключаємо процеси, боти та CRM до єдиної системи.",price:"Від $200",summaryTitle:"Що ми автоматизуємо",summary:"Продажі, бронювання, заявки, облік і клієнтську підтримку без зайвої рутини.",items:[["01","Telegram-бот продажів"],["02","Бот бронювання"],["03","CRM і webhook-мости"],["04","AI-підтримка"]]},
-      infrastructure:{kicker:"03 / INFRASTRUCTURE",crumb:"INFRASTRUCTURE",title:"Надійна <span class='accent'>інфраструктура.</span>",intro:"Налаштовуємо швидке й захищене середовище для ваших сервісів.",price:"Від $12/міс.",summaryTitle:"Що ми розгортаємо",summary:"Cloud-середовища, VPS, резервування та моніторинг для стабільної роботи.",items:[["01","Cloud Start"],["02","VPS Pro"],["03","Dedicated Cluster"],["04","Моніторинг і backup"]]},
+      web:{kicker:"01 / WEB",crumb:"WEB",title:"Сайти та <span class='accent'>інтернет-магазини.</span>",intro:"Створюємо швидкі й зрозумілі цифрові продукти, які продають.",price:"Від $95",summaryTitle:"Що ми створюємо",summary:"Лендінги, корпоративні сайти, магазини та складні web-портали з адаптивним дизайном.",items:[["01","Сайт-візитка — $95"],["02","Лендінг — $195"],["03","Корпоративний сайт — $365"],["04","Інтернет-магазин — $490"]]},
+      automation:{kicker:"02 / AUTOMATION",crumb:"AUTOMATION",title:"Автоматизація <span class='accent'>щоденної роботи.</span>",intro:"Підключаємо процеси, боти та CRM до єдиної системи.",price:"Від $140",summaryTitle:"Що ми автоматизуємо",summary:"Продажі, бронювання, заявки, облік і клієнтську підтримку без зайвої рутини.",items:[["01","Бот техпідтримки — $140"],["02","Бот замовлень — $180"],["03","Бот бронювання — $230"],["04","Бот CRM — $310"]]},
+      infrastructure:{kicker:"03 / INFRASTRUCTURE",crumb:"INFRASTRUCTURE",title:"Надійна <span class='accent'>інфраструктура.</span>",intro:"Налаштовуємо швидке й захищене середовище для ваших сервісів.",price:"Від $4/міс.",summaryTitle:"Що ми розгортаємо",summary:"Cloud-середовища, VPS, резервування та моніторинг для стабільної роботи.",items:[["01","Початковий cloud — $4/міс."],["02","Cloud для бізнесу — $8/міс."],["03","Виділений сервер — $18/міс."],["04","Моніторинг і backup"]]},
       growth:{kicker:"04 / GROWTH",crumb:"GROWTH",title:"Цифровий <span class='accent'>розвиток.</span>",intro:"Допомагаємо привернути правильну аудиторію й вимірювати результат.",price:"Від $180/міс.",summaryTitle:"Що ми оптимізуємо",summary:"SEO-структуру, контент, аналітику й ключові сторінки для сталого залучення клієнтів.",items:[["01","SEO-аудит"],["02","SEO-підтримка"],["03","Аналітика й звіти"],["04","Контент-стратегія"]]},
       support:{kicker:"05 / SUPPORT",crumb:"SUPPORT",title:"Технічна <span class='accent'>підтримка.</span>",intro:"Беремо на себе оновлення, стабільність і швидке технічне реагування.",price:"Від $90/міс.",summaryTitle:"Що ми супроводжуємо",summary:"Сайти, боти та сервери з регулярним оновленням і контролем доступності.",items:[["01","Техпідтримка"],["02","Оновлення й патчі"],["03","Моніторинг 24/7"],["04","Резервне копіювання"]]}
     };
