@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buildora — Усі послуги</title>
+  <meta name="description" content="Web-сайти, автоматизація, хмарна інфраструктура, SEO та технічна підтримка від Buildora.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root{--bg:#f6f6f4;--card:#efeee9;--ink:#1a1a18;--muted:#777b70;--line:#dcdcd6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.mono{font-family:"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.12em}
+    .header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line);background:rgba(246,246,244,.94)}
+    .brand{display:inline-flex;align-items:center;gap:10px;width:max-content;color:var(--ink);text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}
+    .nav{display:flex;gap:24px}.nav a{text-decoration:none;color:var(--muted);font-size:11px}.nav a.active,.nav a:hover{color:var(--ink)}
+    .header-right{justify-self:end}.cta{height:44px;display:inline-flex;align-items:center;gap:24px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:0 14px;text-decoration:none;font-size:11px;font-weight:700}.cta b{font-size:18px;font-weight:400}
+    main{max-width:1364px;margin:auto;padding:70px 38px 80px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:9px}.eyebrow i{width:8px;height:8px;border-radius:50%;background:#96a17f}
+    h1{max-width:900px;margin:20px 0 46px;font-size:clamp(48px,7vw,96px);line-height:.92;letter-spacing:-.07em}.accent{color:var(--muted);font-weight:400}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{min-height:330px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:var(--card);padding:26px;text-decoration:none;transition:transform .25s,box-shadow .25s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,26,24,.08)}.card.featured{grid-column:span 2;min-height:280px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .card-top{display:flex;justify-content:space-between;color:var(--muted);font-size:9px}.card h2{margin:60px 0 12px;font-size:clamp(32px,4vw,54px);line-height:1;letter-spacing:-.055em}.card.featured h2{margin-top:50px}.card p{max-width:480px;margin:0;color:#66695f;font-size:14px;line-height:1.6}.card-arrow{align-self:flex-end;width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:18px}.card-feature{align-self:center;height:190px;border:1px solid var(--line);background:#dce4d2;display:grid;place-items:center}.card-feature span{width:68%;height:60%;border:1px solid rgba(26,26,24,.12);background:#fbfbf9;box-shadow:0 16px 30px rgba(26,26,24,.07)}
+    .web{background:#dce4d2}.automation{background:#e5e5e3}.infrastructure{background:#e6e1d5}.growth{background:#dbe1e7}.support{background:#ded7c9}
+    .footer{border-top:1px solid var(--line);padding:34px 38px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.footer-brand{font-size:12px;font-weight:800}.footer-links{display:flex;gap:22px}.footer-links a,.footer-copy{text-decoration:none;color:var(--muted);font-size:9px}.footer-copy{text-align:right}
+    @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}main{padding:48px 18px 60px}.grid{grid-template-columns:1fr}.card.featured{grid-column:auto;grid-template-columns:1fr}.card-feature{display:none}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}.footer-copy{text-align:right}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>BUILDORA</a>
+    <nav class="nav" aria-label="Головна навігація"><a class="active" href="services.html">Послуги</a><a href="index.html">Головна</a></nav>
+    <div class="header-right"><a class="cta" href="mailto:hello@buildora.dev"><span>Зв'язатися</span><b>↗</b></a></div>
+  </header>
+  <main>
+    <div class="eyebrow mono"><i></i> 05 послуг для цифрового росту</div>
+    <h1>Від ідеї до <span class="accent">діючого продукту.</span></h1>
+    <section class="grid" aria-label="Усі послуги">
+      <a class="card featured web" href="service.html?service=web"><div><div class="card-top mono"><span>01 / WEB</span><span>Від $250</span></div><h2>Сайти й інтернет-магазини</h2><p>Лендінги, корпоративні сайти та повноцінні магазини з оплатою й доставкою.</p></div><div class="card-feature"><span></span></div></a>
+      <a class="card automation" href="service.html?service=automation"><div><div class="card-top mono"><span>02 / AUTOMATION</span><span>Від $200</span></div><h2>Автоматизація</h2><p>Telegram-боти, CRM-зв'язки, бронювання та AI-підтримка.</p></div><span class="card-arrow">↗</span></a>
+      <a class="card infrastructure" href="service.html?service=infrastructure"><div><div class="card-top mono"><span>03 / INFRASTRUCTURE</span><span>Від $12/міс.</span></div><h2>Інфраструктура</h2><p>Хмарні сервери, VPS і виділені ресурси для безперебійної роботи.</p></div><span class="card-arrow">↗</span></a>
+      <a class="card growth" href="service.html?service=growth"><div><div class="card-top mono"><span>04 / GROWTH</span><span>Від $180/міс.</span></div><h2>SEO й розвиток</h2><p>Аналітика, пошукова оптимізація та контент для стабільного росту.</p></div><span class="card-arrow">↗</span></a>
+      <a class="card support" href="service.html?service=support"><div><div class="card-top mono"><span>05 / SUPPORT</span><span>Від $90/міс.</span></div><h2>Підтримка</h2><p>Оновлення, моніторинг, резервні копії та швидке технічне реагування.</p></div><span class="card-arrow">↗</span></a>
+    </section>
+  </main>
+  <footer class="footer">
+    <a class="footer-brand" href="index.html" style="text-decoration:none">BUILDORA</a>
+    <div class="footer-links"><a href="services.html">Послуги</a><a href="mailto:hello@buildora.dev">Контакти</a></div>
+    <div class="footer-copy">© 2026 BUILDORA</div>
+  </footer>
+</body>
+</html>
