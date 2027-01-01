@@ -13,6 +13,7 @@
       @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}.header-right{gap:4px}.cta{height:40px;padding:0 10px}.lang{padding:7px 3px;font-size:9px}main{padding:46px 18px 60px}.policy{grid-template-columns:1fr}.item:last-child{grid-column:auto}.bottom{align-items:flex-start;flex-direction:column;gap:16px}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}}
     body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
     footer.footer{background:#e9e1d2;border-color:#d7ccb8;color:var(--ink)}footer.footer .brand,footer.footer .footer-brand{color:var(--ink)}footer.footer .footer-links a,footer.footer .footer-copy{color:#6b5b82}footer.footer .footer-links a:hover{color:#3f2a64}
+    .header{animation:header-enter .7s cubic-bezier(.22,1,.36,1) both}.hero{animation:hero-enter .8s .12s cubic-bezier(.22,1,.36,1) both}.eyebrow{animation:fade-up .55s .05s ease both}.item,.bottom{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.22,1,.36,1),box-shadow .25s,border-color .25s}.item.is-visible,.bottom.is-visible{opacity:1;transform:translateY(0)}.item:hover{transform:translateY(-4px);border-color:#b7b09f;box-shadow:0 16px 32px rgba(26,26,24,.07)}.bottom a,.cta,.footer a{transition:color .2s,transform .2s,opacity .2s}.cta:hover,.bottom a:hover{transform:translateY(-2px)}.brand-mark i{animation:logo-pulse 3.8s ease-in-out infinite}.brand-mark i:nth-child(2){animation-delay:.12s}.brand-mark i:nth-child(3){animation-delay:.24s}.brand-mark i:nth-child(4){animation-delay:.36s}.footer{animation:footer-enter .7s .25s cubic-bezier(.22,1,.36,1) both}@keyframes header-enter{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}@keyframes hero-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fade-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes footer-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes logo-pulse{0%,82%,100%{transform:scale(1)}88%{transform:scale(.82)}94%{transform:scale(1.12)}}@media(prefers-reduced-motion:reduce){.header,.hero,.eyebrow,.footer,.item,.bottom{animation:none!important;transition:none!important}.item,.bottom{opacity:1!important;transform:none!important}}
   </style>
 </head>
 <body>
@@ -113,6 +114,22 @@
     document.querySelectorAll("[data-lang]").forEach(el=>el.addEventListener("click",()=>setLanguage(el.dataset.lang)));
     let saved="uk";try{saved=localStorage.getItem("buildora-language")==="en"?"en":"uk"}catch(e){}
     setLanguage(saved);
+    const animatedElements=[...document.querySelectorAll(".item,.bottom")];
+    if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+      const revealObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            const index=animatedElements.indexOf(entry.target);
+            entry.target.style.transitionDelay=`${Math.max(0,(index%6)*55)}ms`;
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },{threshold:.12,rootMargin:"0px 0px -30px 0px"});
+      animatedElements.forEach(element=>revealObserver.observe(element));
+    }else{
+      animatedElements.forEach(element=>element.classList.add("is-visible"));
+    }
   </script>
 </body>
 </html>
