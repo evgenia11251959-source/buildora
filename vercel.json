@@ -4,6 +4,11 @@
   "rewrites": [
     { "source": "/services", "destination": "/services.html" },
     { "source": "/service", "destination": "/service.html" },
-    { "source": "/contact", "destination": "/contact.html" }
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/offers", "destination": "/offers.html" },
+    { "source": "/process", "destination": "/process.html" },
+    { "source": "/rules", "destination": "/rules.html" },
+    { "source": "/legal", "destination": "/legal.html" }
   ]
 }
