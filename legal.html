@@ -7,39 +7,110 @@
   <style>
     :root{--bg:#f6f6f4;--card:#efeee9;--ink:#1a1a18;--muted:#777b70;--line:#dcdcd6}
     *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit}.mono{font-family:"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.12em}
-    .header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}.nav{display:flex;gap:22px}.nav a{color:var(--muted);font-size:11px;text-decoration:none}.nav a.active,.nav a:hover{color:var(--ink)}.header-right{justify-self:end}.cta{height:44px;display:inline-flex;align-items:center;gap:20px;padding:0 14px;background:var(--ink);color:#fff;text-decoration:none;font-size:11px;font-weight:700}
+    .header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 38px;border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;font-weight:800}.brand-mark{width:22px;height:22px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.brand-mark i{background:var(--ink)}.brand-mark i:first-child{border-radius:50% 50% 0 50%}.nav{display:flex;gap:22px}.nav a{color:var(--muted);font-size:11px;text-decoration:none}.nav a.active,.nav a:hover{color:var(--ink)}.header-right{justify-self:end;display:flex;align-items:center;gap:8px}.lang{border:0;border-radius:999px;background:transparent;color:var(--muted);padding:8px 5px;font-size:10px;cursor:pointer}.lang:hover:not(.active){color:var(--ink);background:rgba(26,26,24,.06)}.lang.active{color:var(--ink);font-weight:800}.cta{height:44px;display:inline-flex;align-items:center;gap:20px;padding:0 14px;background:var(--ink);color:#fff;text-decoration:none;font-size:11px;font-weight:700}
     main{max-width:1180px;margin:auto;padding:70px 38px 90px}.hero h1{max-width:860px;margin:14px 0 18px;font-size:clamp(48px,7vw,88px);line-height:.92;letter-spacing:-.07em}.eyebrow{color:var(--muted);font-size:9px}.accent{color:var(--muted)}.lead{max-width:760px;color:#66695f;font-size:16px;line-height:1.7}.policy{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:42px}.item{border:1px solid var(--line);background:var(--card);padding:22px}.item h2{margin:0 0 10px;font-size:17px}.item p,.item ul{margin:0;color:#66695f;font-size:12px;line-height:1.65}.item ul{padding-left:18px}.item:last-child{grid-column:1/-1}.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:22px;border:1px solid var(--line)}.bottom p{margin:0;color:#66695f;font-size:12px}.bottom a{font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
     .footer{border-top:1px solid var(--line);padding:34px 38px;display:grid;grid-template-columns:1fr auto 1fr}.footer a{text-decoration:none}.footer-links{display:flex;gap:22px}.footer-links a,.footer-copy{color:var(--muted);font-size:9px}.footer-copy{text-align:right}
-    @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}main{padding:46px 18px 60px}.policy{grid-template-columns:1fr}.item:last-child{grid-column:auto}.bottom{align-items:flex-start;flex-direction:column;gap:16px}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}}
+      @media(max-width:800px){.header{grid-template-columns:1fr auto;padding:0 18px}.nav{display:none}.header-right{gap:4px}.cta{height:40px;padding:0 10px}.lang{padding:7px 3px;font-size:9px}main{padding:46px 18px 60px}.policy{grid-template-columns:1fr}.item:last-child{grid-column:auto}.bottom{align-items:flex-start;flex-direction:column;gap:16px}.footer{grid-template-columns:1fr auto;padding:28px 18px}.footer-links{display:none}}
   </style>
 </head>
 <body>
-  <header class="header"><a class="brand" href="/"><span class="brand-mark"><i></i><i></i><i></i><i></i></span>BUILDORA</a><nav class="nav"><a href="/services">Послуги</a><a class="active" href="/legal">Політика</a><a href="/contact">Контакти</a></nav><div class="header-right"><a class="cta" href="/contact">Надіслати запит ↗</a></div></header>
-  <main><div class="eyebrow mono">05 / LEGAL</div><section class="hero"><h1>Конфіденційність <span class="accent">і політика.</span></h1><p class="lead">Контактні дані використовуються лише для відповідей на заявки та узгодження проєкту. Дані не продаються третім сторонам.</p></section>
+  <header class="header"><a class="brand" href="/"><span class="brand-mark"><i></i><i></i><i></i><i></i></span>BUILDORA</a><nav class="nav"><a href="/services" data-i18n="navServices">Послуги</a><a class="active" href="/legal" data-i18n="navPolicy">Політика</a><a href="/contact" data-i18n="navContacts">Контакти</a></nav><div class="header-right"><button class="lang active" data-lang="uk" aria-label="Українська" aria-pressed="true">UA</button><button class="lang" data-lang="en" aria-label="English" aria-pressed="false">ENG</button><a class="cta" href="/contact"><span data-i18n="cta">Надіслати запит</span> ↗</a></div></header>
+  <main><div class="eyebrow mono">05 / LEGAL</div><section class="hero"><h1><span data-i18n="title1">Конфіденційність</span> <span class="accent" data-i18n="title2">і політика.</span></h1><p class="lead" data-i18n="lead">Контактні дані використовуються лише для відповідей на заявки та узгодження проєкту. Дані не продаються третім сторонам.</p></section>
     <section class="policy">
-      <article class="item"><h2>Використання контактних даних</h2><p>Ім’я, електронна пошта, номер телефону та опис проєкту обробляються для зв’язку і підготовки пропозиції. Дані не передаються рекламним платформам без окремої згоди.</p></article>
-      <article class="item"><h2>Cookies і технічне зберігання</h2><p>Сайт не використовує cookies для продажу даних користувачів. Браузер або платформа хостингу може тимчасово зберігати технічні дані для базових функцій і безпеки.</p></article>
-      <article class="item"><h2>Доступи й конфіденційність</h2><p>Доступи до акаунтів, хостингу, CRM і платіжних систем залишаються конфіденційними. Вони передаються захищеним каналом і не публікуються.</p></article>
-      <article class="item"><h2>Зберігання даних</h2><p>Дані заявки зберігаються стільки, скільки потрібно для відповіді, узгодження обсягу й виконання договірних взаємовідносин.</p></article>
-      <article class="item"><h2>Копіювання та аналітика</h2><p>Статистичні дані можуть використовуватися в узагальненому вигляді для вдосконалення послуг, якщо це не розкриває особу конкретного клієнта.</p></article>
-      <article class="item"><h2>Передача даних третім сторонам</h2><p>Платіжні, поштові, хостинг-провайдери або CRM отримують дані лише в межах, потрібних для зазначеної функції й погодженого проєкту.</p></article>
-      <article class="item"><h2>Умови пакета і витрати</h2><p>Умови пакета узгоджуються письмово перед стартом. Домени, сторонні ліцензії, комісії провайдерів і інші витрати не включені без окремої згадки.</p></article>
-      <article class="item"><h2>Орієнтовна оцінка</h2><p>Ціна в каталозі є попередньою основою вибору пакета й може змінитися після перевірки складності, доступів або сторонніх вимог.</p></article>
-      <article class="item"><h2>Оплата і етапи</h2><p>Розподіл оплати на етапи має бути зафіксований до старту. Комісії банку або платіжного провайдера оплачуються за правилами провайдера.</p></article>
-      <article class="item"><h2>Право на контент клієнта</h2><p>Клієнт підтверджує наявність прав на надані тексти, фото, логотипи, торгові знаки і медіафайли до публікації.</p></article>
-      <article class="item"><h2>Інтелектуальна власність</h2><p>Після повної оплати власнику передаються погоджені матеріали й права в межах договору. Сторонні ліцензії залишаються під правилами їх власників.</p></article>
-      <article class="item"><h2>Обмеження відповідальності</h2><p>Buildora не відповідає за відмови сторонніх сервісів, зміни API, блокування акаунтів провайдером або втрати через позапланові втручання клієнта.</p></article>
-      <article class="item"><h2>Гарантії технічного обсягу</h2><p>Гарантується виконання затверджених функцій і виправлення погоджених дефектів у визначений тестовий строк. Нові вимоги оцінюються окремо.</p></article>
-      <article class="item"><h2>Результати SEO і реклами</h2><p>Конкретні позиції, продажі або показники реклами не гарантовані, оскільки залежать від ніші, бюджету, конкуренції й алгоритмів платформ.</p></article>
-      <article class="item"><h2>Підтримка після запуску</h2><p>Підтримка надається за тарифом або окремим договором і включає лише узгодженні перевірки, оновлення й консультації.</p></article>
-      <article class="item"><h2>Резервування даних</h2><p>Рівень резервного копіювання визначається вибраним хостинг-планом або договором. Клієнт має зберігати власні критичні копії даних.</p></article>
-      <article class="item"><h2>Передача результату й доступів</h2><ul><li>Власник отримує погоджені вихідні матеріали та доступи.</li><li>Сторонні витрати не включені без окремої згадки.</li><li>Доступи переоформлюються на власника після завершення робіт.</li></ul></article>
-      <article class="item"><h2>Запит на видалення або оновлення даних</h2><p>Користувач може надіслати запит через форму контакту, указавши дані для ідентифікації та конкретну дію. Запит обробляється у розумний строк.</p></article>
-      <article class="item"><h2>Мінімізація персональних даних</h2><p>У проєкті збираються лише дані, необхідні для зв’язку або реалізації узгодженого функціоналу. Непотрібні персональні дані видаляються або замінюються тестовими значеннями.</p></article>
-      <article class="item"><h2>Зміни політики</h2><p>Політика може оновлюватися для відображення змін сервісів чи законодавства. Актуальна редакція завжди доступна на сайті.</p></article>
+      <article class="item" data-policy="contact"><h2>Використання контактних даних</h2><p>Ім’я, електронна пошта, номер телефону та опис проєкту обробляються для зв’язку і підготовки пропозиції. Дані не передаються рекламним платформам без окремої згоди.</p></article>
+      <article class="item" data-policy="cookies"><h2>Cookies і технічне зберігання</h2><p>Сайт не використовує cookies для продажу даних користувачів. Браузер або платформа хостингу може тимчасово зберігати технічні дані для базових функцій і безпеки.</p></article>
+      <article class="item" data-policy="access"><h2>Доступи й конфіденційність</h2><p>Доступи до акаунтів, хостингу, CRM і платіжних систем залишаються конфіденційними. Вони передаються захищеним каналом і не публікуються.</p></article>
+      <article class="item" data-policy="storage"><h2>Зберігання даних</h2><p>Дані заявки зберігаються стільки, скільки потрібно для відповіді, узгодження обсягу й виконання договірних взаємовідносин.</p></article>
+      <article class="item" data-policy="analytics"><h2>Копіювання та аналітика</h2><p>Статистичні дані можуть використовуватися в узагальненому вигляді для вдосконалення послуг, якщо це не розкриває особу конкретного клієнта.</p></article>
+      <article class="item" data-policy="third"><h2>Передача даних третім сторонам</h2><p>Платіжні, поштові, хостинг-провайдери або CRM отримують дані лише в межах, потрібних для зазначеної функції й погодженого проєкту.</p></article>
+      <article class="item" data-policy="package"><h2>Умови пакета і витрати</h2><p>Умови пакета узгоджуються письмово перед стартом. Домени, сторонні ліцензії, комісії провайдерів і інші витрати не включені без окремої згадки.</p></article>
+      <article class="item" data-policy="estimate"><h2>Орієнтовна оцінка</h2><p>Ціна в каталозі є попередньою основою вибору пакета й може змінитися після перевірки складності, доступів або сторонніх вимог.</p></article>
+      <article class="item" data-policy="payment"><h2>Оплата і етапи</h2><p>Розподіл оплати на етапи має бути зафіксований до старту. Комісії банку або платіжного провайдера оплачуються за правилами провайдера.</p></article>
+      <article class="item" data-policy="clientRights"><h2>Право на контент клієнта</h2><p>Клієнт підтверджує наявність прав на надані тексти, фото, логотипи, торгові знаки і медіафайли до публікації.</p></article>
+      <article class="item" data-policy="ip"><h2>Інтелектуальна власність</h2><p>Після повної оплати власнику передаються погоджені матеріали й права в межах договору. Сторонні ліцензії залишаються під правилами їх власників.</p></article>
+      <article class="item" data-policy="liability"><h2>Обмеження відповідальності</h2><p>Buildora не відповідає за відмови сторонніх сервісів, зміни API, блокування акаунтів провайдером або втрати через позапланові втручання клієнта.</p></article>
+      <article class="item" data-policy="scope"><h2>Гарантії технічного обсягу</h2><p>Гарантується виконання затверджених функцій і виправлення погоджених дефектів у визначений тестовий строк. Нові вимоги оцінюються окремо.</p></article>
+      <article class="item" data-policy="results"><h2>Результати SEO і реклами</h2><p>Конкретні позиції, продажі або показники реклами не гарантовані, оскільки залежать від ніші, бюджету, конкуренції й алгоритмів платформ.</p></article>
+      <article class="item" data-policy="support"><h2>Підтримка після запуску</h2><p>Підтримка надається за тарифом або окремим договором і включає лише узгодженні перевірки, оновлення й консультації.</p></article>
+      <article class="item" data-policy="backup"><h2>Резервування даних</h2><p>Рівень резервного копіювання визначається вибраним хостинг-планом або договором. Клієнт має зберігати власні критичні копії даних.</p></article>
+      <article class="item" data-policy="handover"><h2>Передача результату й доступів</h2><ul><li>Власник отримує погоджені вихідні матеріали та доступи.</li><li>Сторонні витрати не включені без окремої згадки.</li><li>Доступи переоформлюються на власника після завершення робіт.</li></ul></article>
+      <article class="item" data-policy="request"><h2>Запит на видалення або оновлення даних</h2><p>Користувач може надіслати запит через форму контакту, указавши дані для ідентифікації та конкретну дію. Запит обробляється у розумний строк.</p></article>
+      <article class="item" data-policy="minimize"><h2>Мінімізація персональних даних</h2><p>У проєкті збираються лише дані, необхідні для зв’язку або реалізації узгодженого функціоналу. Непотрібні персональні дані видаляються або замінюються тестовими значеннями.</p></article>
+      <article class="item" data-policy="changes"><h2>Зміни політики</h2><p>Політика може оновлюватися для відображення змін сервісів чи законодавства. Актуальна редакція завжди доступна на сайті.</p></article>
     </section>
-    <div class="bottom"><p>Політика актуальна для контактної взаємодії та послуг Buildora.</p><a href="/contact">Надіслати запит ↗</a></div>
+    <div class="bottom"><p data-i18n="bottom">Політика актуальна для контактної взаємодії та послуг Buildora.</p><a href="/contact"><span data-i18n="cta">Надіслати запит</span> ↗</a></div>
   </main>
-  <footer class="footer"><a class="brand" href="/">BUILDORA</a><div class="footer-links"><a href="/services">Послуги</a><a href="/contact">Контакти</a></div><div class="footer-copy">© 2026 BUILDORA</div></footer>
+  <footer class="footer"><a class="brand" href="/">BUILDORA</a><div class="footer-links"><a href="/services" data-i18n="navServices">Послуги</a><a href="/legal" data-i18n="navPolicy">Політика</a><a href="/contact" data-i18n="navContacts">Контакти</a></div><div class="footer-copy">© 2026 BUILDORA</div></footer>
+  <script>
+    const policyCopy={
+      uk:{
+        navServices:"Послуги",navPolicy:"Політика",navContacts:"Контакти",cta:"Надіслати запит",
+        title1:"Конфіденційність",title2:"і політика.",lead:"Контактні дані використовуються лише для відповідей на заявки та узгодження проєкту. Дані не продаються третім сторонам.",bottom:"Політика актуальна для контактної взаємодії та послуг Buildora.",
+        contact:["Використання контактних даних","Ім’я, електронна пошта, номер телефону та опис проєкту обробляються для зв’язку і підготовки пропозиції. Дані не передаються рекламним платформам без окремої згоди."],
+        cookies:["Cookies і технічне зберігання","Сайт не використовує cookies для продажу даних користувачів. Браузер або платформа хостингу може тимчасово зберігати технічні дані для базових функцій і безпеки."],
+        access:["Доступи й конфіденційність","Доступи до акаунтів, хостингу, CRM і платіжних систем залишаються конфіденційними. Вони передаються захищеним каналом і не публікуються."],
+        storage:["Зберігання даних","Дані заявки зберігаються стільки, скільки потрібно для відповіді, узгодження обсягу й виконання договірних взаємовідносин."],
+        analytics:["Копіювання та аналітика","Статистичні дані можуть використовуватися в узагальненому вигляді для вдосконалення послуг, якщо це не розкриває особу конкретного клієнта."],
+        third:["Передача даних третім сторонам","Платіжні, поштові, хостинг-провайдери або CRM отримують дані лише в межах, потрібних для зазначеної функції й погодженого проєкту."],
+        package:["Умови пакета і витрати","Умови пакета узгоджуються письмово перед стартом. Домени, сторонні ліцензії, комісії провайдерів і інші витрати не включені без окремої згадки."],
+        estimate:["Орієнтовна оцінка","Ціна в каталозі є попередньою основою вибору пакета й може змінитися після перевірки складності, доступів або сторонніх вимог."],
+        payment:["Оплата і етапи","Розподіл оплати на етапи має бути зафіксований до старту. Комісії банку або платіжного провайдера оплачуються за правилами провайдера."],
+        clientRights:["Право на контент клієнта","Клієнт підтверджує наявність прав на надані тексти, фото, логотипи, торгові знаки і медіафайли до публікації."],
+        ip:["Інтелектуальна власність","Після повної оплати власнику передаються погоджені матеріали й права в межах договору. Сторонні ліцензії залишаються під правилами їх власників."],
+        liability:["Обмеження відповідальності","Buildora не відповідає за відмови сторонніх сервісів, зміни API, блокування акаунтів провайдером або втрати через позапланові втручання клієнта."],
+        scope:["Гарантії технічного обсягу","Гарантується виконання затверджених функцій і виправлення погоджених дефектів у визначений тестовий строк. Нові вимоги оцінюються окремо."],
+        results:["Результати SEO і реклами","Конкретні позиції, продажі або показники реклами не гарантовані, оскільки залежать від ніші, бюджету, конкуренції й алгоритмів платформ."],
+        support:["Підтримка після запуску","Підтримка надається за тарифом або окремим договором і включає лише узгодженні перевірки, оновлення й консультації."],
+        backup:["Резервування даних","Рівень резервного копіювання визначається вибраним хостинг-планом або договором. Клієнт має зберігати власні критичні копії даних."],
+        handover:["Передача результату й доступів","Власник отримує погоджені вихідні матеріали та доступи.::Сторонні витрати не включені без окремої згадки.::Доступи переоформлюються на власника після завершення робіт."],
+        request:["Запит на видалення або оновлення даних","Користувач може надіслати запит через форму контакту, указавши дані для ідентифікації та конкретну дію. Запит обробляється у розумний строк."],
+        minimize:["Мінімізація персональних даних","У проєкті збираються лише дані, необхідні для зв’язку або реалізації узгодженого функціоналу. Непотрібні персональні дані видаляються або замінюються тестовими значеннями."],
+        changes:["Зміни політики","Політика може оновлюватися для відображення змін сервісів чи законодавства. Актуальна редакція завжди доступна на сайті."]
+      },
+      en:{
+        navServices:"Services",navPolicy:"Policy",navContacts:"Contact",cta:"Send a request",
+        title1:"Privacy",title2:"and policy.",lead:"Contact details are used only to reply to inquiries and agree on the project. Data is never sold to third parties.",bottom:"This policy applies to Buildora’s contact interactions and services.",
+        contact:["Use of contact data","Name, email address, phone number and project description are processed for communication and proposal preparation. Data is not shared with advertising platforms without separate consent."],
+        cookies:["Cookies and technical storage","The website does not use cookies to sell user data. The browser or hosting platform may temporarily store technical data for basic functions and security."],
+        access:["Credentials and confidentiality","Access to accounts, hosting, CRM and payment systems remains confidential. It is transferred through secure channels and is never published."],
+        storage:["Data retention","Submitted data is kept for as long as necessary to reply, agree on scope and fulfil contractual obligations."],
+        analytics:["Copying and analytics","Aggregated statistical data may be used to improve services when it does not reveal the identity of an individual customer."],
+        third:["Sharing data with third parties","Payment, email, hosting providers or CRM systems receive data only to the extent required for the specified function and agreed project."],
+        package:["Package terms and costs","Package terms are agreed in writing before work begins. Domains, third-party licences, provider fees and other costs are excluded unless specifically mentioned."],
+        estimate:["Estimate","Catalog prices are a preliminary basis for selecting a package and may change after complexity, access requirements or third-party requirements are reviewed."],
+        payment:["Payment and stages","The payment schedule must be confirmed before the start of work. Bank or payment-provider fees are handled under the provider’s terms."],
+        clientRights:["Rights to client content","The client confirms that they hold the rights to texts, photos, logos, trademarks and media provided for publication."],
+        ip:["Intellectual property","After full payment, agreed materials and rights are transferred to the owner within the scope of the contract. Third-party licences remain subject to their owners’ terms."],
+        liability:["Limitation of liability","Buildora is not responsible for third-party service failures, API changes, account blocking by providers or losses caused by unplanned client intervention."],
+        scope:["Technical scope warranty","Agreed functions are delivered and confirmed defects are corrected during the specified testing period. New requirements are assessed separately."],
+        results:["SEO and advertising results","Specific rankings, sales or advertising metrics cannot be guaranteed because they depend on the niche, budget, competition and platform algorithms."],
+        support:["Support after launch","Support is provided under a plan or a separate agreement and includes only agreed checks, updates and consultations."],
+        backup:["Data backup","The backup level is determined by the selected hosting plan or agreement. The client must retain critical copies of their own data."],
+        handover:["Delivery and access handover","The owner receives agreed source materials and access.::Third-party costs are excluded unless specifically mentioned.::Access is transferred to the owner after completion."],
+        request:["Request to delete or update data","A user may submit a request through the contact form, specifying identification details and the requested action. The request is handled within a reasonable period."],
+        minimize:["Data minimisation","A project collects only data needed for communication or the agreed functionality. Unnecessary personal data is deleted or replaced with test values."],
+        changes:["Policy changes","The policy may be updated to reflect service or legal changes. The current version is always available on the website."]
+      }
+    };
+    function setLanguage(next){
+      const copy=policyCopy[next];
+      document.documentElement.lang=next==="uk"?"uk":"en";
+      document.title=next==="uk"?"Buildora — Конфіденційність і політика":"Buildora — Privacy & Policy";
+      document.querySelectorAll("[data-i18n]").forEach(el=>{if(copy[el.dataset.i18n])el.textContent=copy[el.dataset.i18n]});
+      document.querySelectorAll("[data-lang]").forEach(el=>{const active=el.dataset.lang===next;el.classList.toggle("active",active);el.setAttribute("aria-pressed",String(active))});
+      document.querySelectorAll("[data-policy]").forEach(article=>{
+        const value=copy[article.dataset.policy];
+        if(!value)return;
+        article.querySelector("h2").textContent=value[0];
+        if(article.querySelector("ul")){
+          article.querySelector("ul").innerHTML=value[1].split("::").map(text=>`<li>${text}</li>`).join("");
+        }else article.querySelector("p").textContent=value[1];
+      });
+      try{localStorage.setItem("buildora-language",next)}catch(e){}
+    }
+    document.querySelectorAll("[data-lang]").forEach(el=>el.addEventListener("click",()=>setLanguage(el.dataset.lang)));
+    let saved="uk";try{saved=localStorage.getItem("buildora-language")==="en"?"en":"uk"}catch(e){}
+    setLanguage(saved);
+  </script>
 </body>
 </html>
